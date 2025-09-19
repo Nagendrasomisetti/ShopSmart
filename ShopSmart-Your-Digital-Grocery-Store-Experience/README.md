@@ -76,8 +76,9 @@ Manage products, orders, users, and analytics in the Admin Dashboard.
 📹 Watch the Demo Video: https://drive.google.com/file/d/1zsgP26m-dup_JVXYLu7Hem56cxW76fS4/view?usp=drive_link
 
 👨‍💻 Author
-Chaitanya Ponnada
+Nagendra Somisetti
 Full-Stack Developer passionate about building scalable, user-focused web applications.
 
 📄 License
 This project is for educational and demonstration purposes only.
+
